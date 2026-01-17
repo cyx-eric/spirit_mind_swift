@@ -1,0 +1,48 @@
+name: spirit_mind
+description: A new Flutter project for CBT ABCDE model.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: 1.0.8
+  sqflite_sqlcipher: 3.4.0
+  path: 1.9.1
+  intl: 0.20.2
+  sqflite_common_ffi: 2.4.0+1
+  path_provider: 2.1.5
+  share_plus: 12.0.1
+  archive: 4.0.7
+  icloud_storage: 2.2.0
+  shared_preferences: 2.5.4
+  file_picker: 10.3.8
+  flutter_slidable: 4.0.3
+  flutter_secure_storage: 10.0.0
+  flutter_quill: 11.5.0
+  markdown_quill: 4.3.0
+  markdown: 7.3.0
+  image_picker: 1.2.1
+  easy_image_viewer: 1.5.1
+  modal_bottom_sheet: 3.0.0
+  super_context_menu: 0.9.1
+  pull_down_button: ^0.10.2
+  blurry: ^1.4.2
+  flutter_local_notifications: ^19.5.0
+  timezone: ^0.10.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: 2.0.3
+  flutter_launcher_icons: 0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
